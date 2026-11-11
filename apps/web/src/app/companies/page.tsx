@@ -206,7 +206,7 @@ export default function CompaniesPage() {
                     variant="ghost"
                     size="icon-sm"
                     className="flex-none"
-                    aria-label="Delete company"
+                    aria-label={`Delete ${company.name}`}
                     onClick={() => deleteMutation.mutate(company.id)}
                     disabled={deleteMutation.isPending}
                   >
