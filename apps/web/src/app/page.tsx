@@ -6,7 +6,6 @@ import Link from 'next/link';
 import { AppHeader } from '@/components/app-header';
 import { buttonVariants } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
-import { Separator } from '@/components/ui/separator';
 import { Badge } from '@/components/ui/badge';
 import { Icons } from '@/lib/icons';
 import { apiFetch } from '@/lib/api';
