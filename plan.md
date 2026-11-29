@@ -128,8 +128,8 @@ On low-time days: fix a UI bug, add a loading skeleton, improve error messages, 
 
 ## Deployment
 
-- Frontend → Vercel (auto-deploy on push to main)
-- API + PostgreSQL → Railway (auto-deploy on push to main)
+- Frontend → Vercel (auto-deploy on push to master)
+- API + PostgreSQL → Railway (auto-deploy on push to master)
 - Environment variables managed via Vercel/Railway dashboards
 
 ---
