@@ -7,6 +7,8 @@ import { AppHeader } from '@/components/app-header';
 import { buttonVariants } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
+import { Separator } from '@/components/ui/separator';
+import { Skeleton } from '@/components/ui/skeleton';
 import { Icons } from '@/lib/icons';
 import { apiFetch } from '@/lib/api';
 import { APPLICATION_STATUSES } from '@/lib/application-status';
@@ -124,7 +126,33 @@ export default function Home() {
       <main className="mx-auto flex w-full max-w-screen-2xl flex-1 flex-col gap-6 p-4 sm:p-6">
         <h1 className="sr-only">Dashboard</h1>
         {isLoading ? (
-          <p className="text-muted-foreground text-sm">Loading dashboard…</p>
+          <div className="flex flex-col gap-6">
+            <p className="sr-only">Loading dashboard…</p>
+            <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+              {Array.from({ length: 4 }).map((_, index) => (
+                <Card key={index} aria-hidden="true">
+                  <CardContent className="flex items-center justify-between p-4">
+                    <div className="flex flex-col gap-2">
+                      <Skeleton className="h-3 w-16" />
+                      <Skeleton className="h-7 w-10" />
+                    </div>
+                    <Skeleton className="size-5" />
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+            <div className="grid gap-4 sm:grid-cols-2">
+              {Array.from({ length: 2 }).map((_, index) => (
+                <Card key={index} aria-hidden="true">
+                  <CardContent className="flex flex-col gap-3 p-4">
+                    <Skeleton className="h-4 w-1/2" />
+                    <Skeleton className="h-12 w-full" />
+                    <Skeleton className="h-12 w-full" />
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+          </div>
         ) : (
           <>
             {/* Stats row */}
