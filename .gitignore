@@ -40,6 +40,9 @@ pnpm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
+# Local agent workspace
+.claude/
+
 # Editor
 .vscode/*
 !.vscode/extensions.json
