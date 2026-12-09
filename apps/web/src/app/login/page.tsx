@@ -1,5 +1,10 @@
+import type { Metadata } from 'next';
 import { Icons } from '@/lib/icons';
 import { LoginForm } from '@/components/auth/login-form';
+
+export const metadata: Metadata = {
+  title: 'Sign in · Job Hunt Tracker',
+};
 
 export default async function LoginPage({
   searchParams,

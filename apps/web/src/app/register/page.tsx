@@ -1,5 +1,10 @@
+import type { Metadata } from 'next';
 import { Icons } from '@/lib/icons';
 import { RegisterForm } from '@/components/auth/register-form';
+
+export const metadata: Metadata = {
+  title: 'Create account · Job Hunt Tracker',
+};
 
 export default function RegisterPage() {
   return (
