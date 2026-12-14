@@ -226,7 +226,11 @@ export default function Home() {
                       </div>
                       <div className="space-y-3">
                         {actionNeeded.slice(0, 5).map((app) => (
-                          <Link key={app.id} href={`/applications/${app.id}`}>
+                          <Link
+                            key={app.id}
+                            href={`/applications/${app.id}`}
+                            className="block rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                          >
                             <div className="hover:bg-muted/50 flex items-center justify-between gap-3 rounded-md px-1 py-0.5 transition-colors">
                               <div className="min-w-0 flex-1">
                                 <p className="truncate text-sm font-medium">{app.job.title}</p>
