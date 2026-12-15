@@ -294,7 +294,11 @@ export default function Home() {
 
                       <div className="flex flex-col gap-2">
                         {cards.slice(0, 3).map((app) => (
-                          <Link key={app.id} href={`/applications/${app.id}`}>
+                          <Link
+                            key={app.id}
+                            href={`/applications/${app.id}`}
+                            className="block rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                          >
                             <Card className="cursor-pointer transition-shadow hover:shadow-md">
                               <CardContent className="flex flex-col gap-1.5 p-3">
                                 <span className="text-sm font-semibold leading-tight">
