@@ -144,7 +144,11 @@ export default function KanbanPage() {
                   </div>
                 ) : (
                   column.apps.map((app) => (
-                    <Link key={app.id} href={`/applications/${app.id}`}>
+                    <Link
+                      key={app.id}
+                      href={`/applications/${app.id}`}
+                      className="block rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                    >
                       <div
                         draggable
                         onDragStart={(e) => handleDragStart(e, app.id)}
