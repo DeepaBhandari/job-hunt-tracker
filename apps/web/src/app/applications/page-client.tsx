@@ -242,7 +242,11 @@ export default function ApplicationsPage() {
         ) : (
           <div className="grid gap-4">
             {applications.map((app) => (
-              <Link key={app.id} href={`/applications/${app.id}`}>
+              <Link
+                key={app.id}
+                href={`/applications/${app.id}`}
+                className="block rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+              >
                 <Card className="cursor-pointer transition-shadow hover:shadow-md">
                   <CardContent className="pt-6">
                     <div className="flex items-start justify-between gap-4">
